@@ -72,7 +72,7 @@ Sales-Performance-Dashboard/
 │   ├── er_diagram.md
 │   ├── data_quality_report.md
 │   ├── insights_summary.md
-│   └── demo_script.md              # Presentation script & workflow walkthrough
+│               
 ├── tests/
 │   └── test_data_validation.py     # 10 automated pytest validation tests
 ├── Sales_Performance_Dashboard.pbix
