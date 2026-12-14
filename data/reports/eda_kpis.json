@@ -1,0 +1,243 @@
+{
+  "kpis": {
+    "total_sales": 2296919.4883,
+    "total_orders": 5009,
+    "total_quantity": 37871,
+    "average_order_value": 458.5585,
+    "total_profit": 286409.0805,
+    "profit_margin_pct": 12.4693,
+    "unique_product_ids": 1862,
+    "unique_product_names": 1850,
+    "unique_customers": 793
+  },
+  "yearly_sales": [
+    {
+      "order_year": 2014,
+      "total_sales": 483966.1261,
+      "total_profit": 49556.0329,
+      "total_orders": 969,
+      "total_quantity": 7579,
+      "yoy_growth_pct": null
+    },
+    {
+      "order_year": 2015,
+      "total_sales": 470532.509,
+      "total_profit": 61618.6037,
+      "total_orders": 1038,
+      "total_quantity": 7979,
+      "yoy_growth_pct": -2.7757
+    },
+    {
+      "order_year": 2016,
+      "total_sales": 609205.598,
+      "total_profit": 81795.1743,
+      "total_orders": 1315,
+      "total_quantity": 9837,
+      "yoy_growth_pct": 29.4715
+    },
+    {
+      "order_year": 2017,
+      "total_sales": 733215.2552,
+      "total_profit": 93439.2696,
+      "total_orders": 1687,
+      "total_quantity": 12476,
+      "yoy_growth_pct": 20.356
+    }
+  ],
+  "regional_sales": [
+    {
+      "region": "West",
+      "total_sales": 725457.8245,
+      "total_profit": 108418.4489,
+      "total_orders": 1611,
+      "total_quantity": 12266,
+      "sales_share_pct": 31.5839,
+      "profit_margin_pct": 14.9448
+    },
+    {
+      "region": "East",
+      "total_sales": 678499.868,
+      "total_profit": 91534.8388,
+      "total_orders": 1401,
+      "total_quantity": 10616,
+      "sales_share_pct": 29.5396,
+      "profit_margin_pct": 13.4908
+    },
+    {
+      "region": "Central",
+      "total_sales": 501239.8908,
+      "total_profit": 39706.3625,
+      "total_orders": 1175,
+      "total_quantity": 8780,
+      "sales_share_pct": 21.8223,
+      "profit_margin_pct": 7.9216
+    },
+    {
+      "region": "South",
+      "total_sales": 391721.905,
+      "total_profit": 46749.4303,
+      "total_orders": 822,
+      "total_quantity": 6209,
+      "sales_share_pct": 17.0542,
+      "profit_margin_pct": 11.9343
+    }
+  ],
+  "category_sales": [
+    {
+      "category": "Technology",
+      "total_sales": 836154.033,
+      "total_profit": 145454.9481,
+      "total_orders": 1544,
+      "total_quantity": 6939,
+      "sales_share_pct": 36.4033,
+      "profit_margin_pct": 17.3957
+    },
+    {
+      "category": "Furniture",
+      "total_sales": 741718.4233,
+      "total_profit": 18463.3316,
+      "total_orders": 1764,
+      "total_quantity": 8026,
+      "sales_share_pct": 32.2919,
+      "profit_margin_pct": 2.4893
+    },
+    {
+      "category": "Office Supplies",
+      "total_sales": 719047.032,
+      "total_profit": 122490.8008,
+      "total_orders": 3742,
+      "total_quantity": 22906,
+      "sales_share_pct": 31.3048,
+      "profit_margin_pct": 17.0352
+    }
+  ],
+  "top_10_products": [
+    {
+      "product_name": "Canon imageCLASS 2200 Advanced Copier",
+      "category": "Technology",
+      "sub_category": "Copiers",
+      "total_sales": 61599.824,
+      "total_profit": 25199.928,
+      "total_quantity": 20,
+      "total_orders": 5
+    },
+    {
+      "product_name": "Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind",
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "total_sales": 27453.384,
+      "total_profit": 7753.039,
+      "total_quantity": 31,
+      "total_orders": 10
+    },
+    {
+      "product_name": "Cisco TelePresence System EX90 Videoconferencing Unit",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "total_sales": 22638.48,
+      "total_profit": -1811.0784,
+      "total_quantity": 6,
+      "total_orders": 1
+    },
+    {
+      "product_name": "HON 5400 Series Task Chairs for Big and Tall",
+      "category": "Furniture",
+      "sub_category": "Chairs",
+      "total_sales": 21870.576,
+      "total_profit": 0.0,
+      "total_quantity": 39,
+      "total_orders": 8
+    },
+    {
+      "product_name": "GBC DocuBind TL300 Electric Binding System",
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "total_sales": 19823.479,
+      "total_profit": 2233.5051,
+      "total_quantity": 37,
+      "total_orders": 11
+    },
+    {
+      "product_name": "GBC Ibimaster 500 Manual ProClick Binding System",
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "total_sales": 19024.5,
+      "total_profit": 760.98,
+      "total_quantity": 48,
+      "total_orders": 9
+    },
+    {
+      "product_name": "Hewlett Packard LaserJet 3310 Copier",
+      "category": "Technology",
+      "sub_category": "Copiers",
+      "total_sales": 18839.686,
+      "total_profit": 6983.8836,
+      "total_quantity": 38,
+      "total_orders": 8
+    },
+    {
+      "product_name": "HP Designjet T520 Inkjet Large Format Printer - 24\" Color",
+      "category": "Technology",
+      "sub_category": "Machines",
+      "total_sales": 18374.895,
+      "total_profit": 4094.9766,
+      "total_quantity": 12,
+      "total_orders": 3
+    },
+    {
+      "product_name": "GBC DocuBind P400 Electric Binding System",
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "total_sales": 17965.068,
+      "total_profit": -1878.1662,
+      "total_quantity": 27,
+      "total_orders": 6
+    },
+    {
+      "product_name": "High Speed Automatic Electric Letter Opener",
+      "category": "Office Supplies",
+      "sub_category": "Supplies",
+      "total_sales": 17030.312,
+      "total_profit": -262.0048,
+      "total_quantity": 11,
+      "total_orders": 3
+    }
+  ],
+  "bottom_profit_subcategories": [
+    {
+      "category": "Furniture",
+      "sub_category": "Tables",
+      "total_sales": 206965.532,
+      "total_profit": -17725.4811,
+      "total_quantity": 1241
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Bookcases",
+      "total_sales": 114879.9963,
+      "total_profit": -3472.556,
+      "total_quantity": 868
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Supplies",
+      "total_sales": 46673.538,
+      "total_profit": -1189.0995,
+      "total_quantity": 647
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Fasteners",
+      "total_sales": 3024.28,
+      "total_profit": 949.5182,
+      "total_quantity": 914
+    },
+    {
+      "category": "Technology",
+      "sub_category": "Machines",
+      "total_sales": 189238.631,
+      "total_profit": 3384.7569,
+      "total_quantity": 440
+    }
+  ]
+}

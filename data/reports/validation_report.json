@@ -1,0 +1,70 @@
+{
+  "overall_status": "PASS",
+  "metrics": {
+    "raw_row_count": 9994,
+    "cleaned_row_count": 9993,
+    "fact_sales_row_count": 9993,
+    "raw_total_sales": 2297200.8603,
+    "cleaned_total_sales": 2296919.4883,
+    "fact_sales_total_sales": 2296919.4883,
+    "raw_vs_cleaned_diff_pct": 0.012248,
+    "cleaned_vs_fact_diff_pct": 0.0,
+    "tolerance_pct": 0.1
+  },
+  "checks": [
+    {
+      "check_name": "Row Count Reconciliation (Raw - Removed = Cleaned = Fact)",
+      "expected": "9993 (raw=9994, removed=1)",
+      "actual": "cleaned=9993, fact_sales=9993",
+      "status": "PASS"
+    },
+    {
+      "check_name": "Total Sales Reconciliation (Raw CSV vs Cleaned CSV <= 0.1%)",
+      "expected": "<= 0.1% diff from 2,297,200.8603",
+      "actual": "2,296,919.4883 (diff=0.012248%)",
+      "status": "PASS"
+    },
+    {
+      "check_name": "Total Sales Reconciliation (Cleaned CSV vs Fact_Sales CSV <= 0.1%)",
+      "expected": "<= 0.1% diff from 2,296,919.4883",
+      "actual": "2,296,919.4883 (diff=0.000000%)",
+      "status": "PASS"
+    },
+    {
+      "check_name": "Critical Columns Non-Null Check",
+      "expected": "0 nulls",
+      "actual": "0 nulls",
+      "status": "PASS"
+    },
+    {
+      "check_name": "Zero Remaining Duplicate Business Records",
+      "expected": "0 duplicates",
+      "actual": "0 duplicates",
+      "status": "PASS"
+    },
+    {
+      "check_name": "Date Standardization & Chronological Order Check",
+      "expected": "0 invalid dates, 0 ship_date < order_date",
+      "actual": "invalid=0, ship_before_order=0",
+      "status": "PASS"
+    },
+    {
+      "check_name": "Star Schema Foreign Key Referential Integrity",
+      "expected": "0 orphan foreign keys",
+      "actual": "0 orphan foreign keys",
+      "status": "PASS"
+    },
+    {
+      "check_name": "Top 10 Products Reconciliation (Cleaned vs Star Schema)",
+      "expected": "Identical Top 10 product ranking and sales",
+      "actual": "Exact match",
+      "status": "PASS"
+    },
+    {
+      "check_name": "Monthly Sales Reconciliation (Cleaned vs Star Schema)",
+      "expected": "Identical 48 monthly totals",
+      "actual": "Exact match",
+      "status": "PASS"
+    }
+  ]
+}

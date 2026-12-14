@@ -1,0 +1,39 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment & credentials
+.env
+*.secret
+*.key
+
+# Oracle SQL*Loader temporary artifacts
+*.bad
+*.dsc
+*.ctl
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Power BI temporary/lock files
+*.pbix.tmp
+~$*.pbix
+
+# Archive files
+*.zip

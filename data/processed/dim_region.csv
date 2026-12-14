@@ -1,0 +1,633 @@
+region_key,region,country,state,city,postal_code
+1,Central,United States,Illinois,Arlington Heights,60004
+2,Central,United States,Illinois,Aurora,60505
+3,Central,United States,Illinois,Bloomington,61701
+4,Central,United States,Illinois,Bolingbrook,60440
+5,Central,United States,Illinois,Buffalo Grove,60089
+6,Central,United States,Illinois,Carol Stream,60188
+7,Central,United States,Illinois,Champaign,61821
+8,Central,United States,Illinois,Chicago,60610
+9,Central,United States,Illinois,Chicago,60623
+10,Central,United States,Illinois,Chicago,60653
+11,Central,United States,Illinois,Danville,61832
+12,Central,United States,Illinois,Decatur,62521
+13,Central,United States,Illinois,Des Plaines,60016
+14,Central,United States,Illinois,Elmhurst,60126
+15,Central,United States,Illinois,Evanston,60201
+16,Central,United States,Illinois,Frankfort,60423
+17,Central,United States,Illinois,Freeport,61032
+18,Central,United States,Illinois,Glenview,60025
+19,Central,United States,Illinois,Highland Park,60035
+20,Central,United States,Illinois,Naperville,60540
+21,Central,United States,Illinois,Normal,61761
+22,Central,United States,Illinois,Oak Park,60302
+23,Central,United States,Illinois,Orland Park,60462
+24,Central,United States,Illinois,Oswego,60543
+25,Central,United States,Illinois,Palatine,60067
+26,Central,United States,Illinois,Park Ridge,60068
+27,Central,United States,Illinois,Peoria,61604
+28,Central,United States,Illinois,Quincy,62301
+29,Central,United States,Illinois,Rockford,61107
+30,Central,United States,Illinois,Romeoville,60441
+31,Central,United States,Illinois,Saint Charles,60174
+32,Central,United States,Illinois,Skokie,60076
+33,Central,United States,Illinois,Tinley Park,60477
+34,Central,United States,Illinois,Wheeling,60090
+35,Central,United States,Illinois,Woodstock,60098
+36,Central,United States,Indiana,Bloomington,47401
+37,Central,United States,Indiana,Columbus,47201
+38,Central,United States,Indiana,Elkhart,46514
+39,Central,United States,Indiana,Greenwood,46142
+40,Central,United States,Indiana,Indianapolis,46203
+41,Central,United States,Indiana,La Porte,46350
+42,Central,United States,Indiana,Lafayette,47905
+43,Central,United States,Indiana,Lawrence,46226
+44,Central,United States,Indiana,Mishawaka,46544
+45,Central,United States,Indiana,New Albany,47150
+46,Central,United States,Indiana,New Castle,47362
+47,Central,United States,Indiana,Noblesville,46060
+48,Central,United States,Indiana,Portage,46368
+49,Central,United States,Indiana,Richmond,47374
+50,Central,United States,Indiana,South Bend,46614
+51,Central,United States,Iowa,Burlington,52601
+52,Central,United States,Iowa,Cedar Rapids,52402
+53,Central,United States,Iowa,Des Moines,50315
+54,Central,United States,Iowa,Dubuque,52001
+55,Central,United States,Iowa,Iowa City,52240
+56,Central,United States,Iowa,Marion,52302
+57,Central,United States,Iowa,Urbandale,50322
+58,Central,United States,Iowa,Waterloo,50701
+59,Central,United States,Kansas,Garden City,67846
+60,Central,United States,Kansas,Manhattan,66502
+61,Central,United States,Kansas,Olathe,66062
+62,Central,United States,Kansas,Overland Park,66212
+63,Central,United States,Kansas,Wichita,67212
+64,Central,United States,Michigan,Ann Arbor,48104
+65,Central,United States,Michigan,Canton,48187
+66,Central,United States,Michigan,Dearborn,48126
+67,Central,United States,Michigan,Dearborn Heights,48127
+68,Central,United States,Michigan,Detroit,48205
+69,Central,United States,Michigan,Detroit,48227
+70,Central,United States,Michigan,Detroit,48234
+71,Central,United States,Michigan,Grand Rapids,49505
+72,Central,United States,Michigan,Holland,49423
+73,Central,United States,Michigan,Jackson,49201
+74,Central,United States,Michigan,Lansing,48911
+75,Central,United States,Michigan,Lincoln Park,48146
+76,Central,United States,Michigan,Midland,48640
+77,Central,United States,Michigan,Mount Pleasant,48858
+78,Central,United States,Michigan,Oak Park,48237
+79,Central,United States,Michigan,Rochester Hills,48307
+80,Central,United States,Michigan,Roseville,48066
+81,Central,United States,Michigan,Royal Oak,48073
+82,Central,United States,Michigan,Saginaw,48601
+83,Central,United States,Michigan,Sterling Heights,48310
+84,Central,United States,Michigan,Taylor,48180
+85,Central,United States,Michigan,Trenton,48183
+86,Central,United States,Michigan,Westland,48185
+87,Central,United States,Minnesota,Apple Valley,55124
+88,Central,United States,Minnesota,Coon Rapids,55433
+89,Central,United States,Minnesota,Cottage Grove,55016
+90,Central,United States,Minnesota,Eagan,55122
+91,Central,United States,Minnesota,Lakeville,55044
+92,Central,United States,Minnesota,Maple Grove,55369
+93,Central,United States,Minnesota,Minneapolis,55407
+94,Central,United States,Minnesota,Moorhead,56560
+95,Central,United States,Minnesota,Rochester,55901
+96,Central,United States,Minnesota,Roseville,55113
+97,Central,United States,Minnesota,Saint Cloud,56301
+98,Central,United States,Minnesota,Saint Paul,55106
+99,Central,United States,Minnesota,Woodbury,55125
+100,Central,United States,Missouri,Columbia,65203
+101,Central,United States,Missouri,Gladstone,64118
+102,Central,United States,Missouri,Independence,64055
+103,Central,United States,Missouri,Jefferson City,65109
+104,Central,United States,Missouri,Kirkwood,63122
+105,Central,United States,Missouri,Saint Charles,63301
+106,Central,United States,Missouri,Saint Louis,63116
+107,Central,United States,Missouri,Saint Peters,63376
+108,Central,United States,Missouri,Springfield,65807
+109,Central,United States,Nebraska,Fremont,68025
+110,Central,United States,Nebraska,Grand Island,68801
+111,Central,United States,Nebraska,Norfolk,68701
+112,Central,United States,Nebraska,Omaha,68104
+113,Central,United States,North Dakota,Fargo,58103
+114,Central,United States,Oklahoma,Broken Arrow,74012
+115,Central,United States,Oklahoma,Edmond,73034
+116,Central,United States,Oklahoma,Lawton,73505
+117,Central,United States,Oklahoma,Muskogee,74403
+118,Central,United States,Oklahoma,Norman,73071
+119,Central,United States,Oklahoma,Oklahoma City,73120
+120,Central,United States,Oklahoma,Tulsa,74133
+121,Central,United States,South Dakota,Aberdeen,57401
+122,Central,United States,South Dakota,Rapid City,57701
+123,Central,United States,South Dakota,Sioux Falls,57103
+124,Central,United States,Texas,Abilene,79605
+125,Central,United States,Texas,Allen,75002
+126,Central,United States,Texas,Amarillo,79109
+127,Central,United States,Texas,Arlington,76017
+128,Central,United States,Texas,Austin,78745
+129,Central,United States,Texas,Baytown,77520
+130,Central,United States,Texas,Beaumont,77705
+131,Central,United States,Texas,Bedford,76021
+132,Central,United States,Texas,Brownsville,78521
+133,Central,United States,Texas,Bryan,77803
+134,Central,United States,Texas,Carrollton,75007
+135,Central,United States,Texas,Cedar Hill,75104
+136,Central,United States,Texas,College Station,77840
+137,Central,United States,Texas,Conroe,77301
+138,Central,United States,Texas,Coppell,75019
+139,Central,United States,Texas,Corpus Christi,78415
+140,Central,United States,Texas,Dallas,75081
+141,Central,United States,Texas,Dallas,75217
+142,Central,United States,Texas,Dallas,75220
+143,Central,United States,Texas,Deer Park,77536
+144,Central,United States,Texas,Edinburg,78539
+145,Central,United States,Texas,El Paso,79907
+146,Central,United States,Texas,Fort Worth,76106
+147,Central,United States,Texas,Frisco,75034
+148,Central,United States,Texas,Garland,75043
+149,Central,United States,Texas,Grand Prairie,75051
+150,Central,United States,Texas,Grapevine,76051
+151,Central,United States,Texas,Haltom City,76117
+152,Central,United States,Texas,Harlingen,78550
+153,Central,United States,Texas,Houston,77036
+154,Central,United States,Texas,Houston,77041
+155,Central,United States,Texas,Houston,77070
+156,Central,United States,Texas,Houston,77095
+157,Central,United States,Texas,Huntsville,77340
+158,Central,United States,Texas,Irving,75061
+159,Central,United States,Texas,Keller,76248
+160,Central,United States,Texas,La Porte,77571
+161,Central,United States,Texas,Laredo,78041
+162,Central,United States,Texas,League City,77573
+163,Central,United States,Texas,Lubbock,79424
+164,Central,United States,Texas,Mansfield,76063
+165,Central,United States,Texas,Mcallen,78501
+166,Central,United States,Texas,Mesquite,75150
+167,Central,United States,Texas,Missouri City,77489
+168,Central,United States,Texas,Odessa,79762
+169,Central,United States,Texas,Pasadena,77506
+170,Central,United States,Texas,Pearland,77581
+171,Central,United States,Texas,Pharr,78577
+172,Central,United States,Texas,Plano,75023
+173,Central,United States,Texas,Port Arthur,77642
+174,Central,United States,Texas,Richardson,75080
+175,Central,United States,Texas,Round Rock,78664
+176,Central,United States,Texas,San Angelo,76903
+177,Central,United States,Texas,San Antonio,78207
+178,Central,United States,Texas,San Marcos,78666
+179,Central,United States,Texas,Texas City,77590
+180,Central,United States,Texas,The Colony,75056
+181,Central,United States,Texas,Tyler,75701
+182,Central,United States,Texas,Waco,76706
+183,Central,United States,Wisconsin,Appleton,54915
+184,Central,United States,Wisconsin,Eau Claire,54703
+185,Central,United States,Wisconsin,Franklin,53132
+186,Central,United States,Wisconsin,Green Bay,54302
+187,Central,United States,Wisconsin,Kenosha,53142
+188,Central,United States,Wisconsin,La Crosse,54601
+189,Central,United States,Wisconsin,Madison,53711
+190,Central,United States,Wisconsin,Milwaukee,53209
+191,Central,United States,Wisconsin,Sheboygan,53081
+192,Central,United States,Wisconsin,Superior,54880
+193,Central,United States,Wisconsin,Waukesha,53186
+194,Central,United States,Wisconsin,Wausau,54401
+195,Central,United States,Wisconsin,West Allis,53214
+196,East,United States,Connecticut,Bristol,06010
+197,East,United States,Connecticut,Danbury,06810
+198,East,United States,Connecticut,Fairfield,06824
+199,East,United States,Connecticut,Manchester,06040
+200,East,United States,Connecticut,Meriden,06450
+201,East,United States,Connecticut,Middletown,06457
+202,East,United States,Connecticut,Milford,06460
+203,East,United States,Connecticut,Norwich,06360
+204,East,United States,Connecticut,Shelton,06484
+205,East,United States,Connecticut,Waterbury,06708
+206,East,United States,Delaware,Dover,19901
+207,East,United States,Delaware,Newark,19711
+208,East,United States,Delaware,Wilmington,19805
+209,East,United States,District of Columbia,Washington,20016
+210,East,United States,Maine,Bangor,04401
+211,East,United States,Maine,Lewiston,04240
+212,East,United States,Maryland,Baltimore,21215
+213,East,United States,Maryland,Clinton,20735
+214,East,United States,Maryland,Columbia,21044
+215,East,United States,Maryland,Gaithersburg,20877
+216,East,United States,Maryland,Hagerstown,21740
+217,East,United States,Maryland,Laurel,20707
+218,East,United States,Maryland,Rockville,20852
+219,East,United States,Massachusetts,Andover,01810
+220,East,United States,Massachusetts,Beverly,01915
+221,East,United States,Massachusetts,Cambridge,02138
+222,East,United States,Massachusetts,Everett,02149
+223,East,United States,Massachusetts,Franklin,02038
+224,East,United States,Massachusetts,Holyoke,01040
+225,East,United States,Massachusetts,Lawrence,01841
+226,East,United States,Massachusetts,Leominster,01453
+227,East,United States,Massachusetts,Lowell,01852
+228,East,United States,Massachusetts,Malden,02148
+229,East,United States,Massachusetts,Marlborough,01752
+230,East,United States,Massachusetts,New Bedford,02740
+231,East,United States,Massachusetts,Quincy,02169
+232,East,United States,Massachusetts,Revere,02151
+233,East,United States,New Hampshire,Concord,03301
+234,East,United States,New Hampshire,Dover,03820
+235,East,United States,New Hampshire,Nashua,03060
+236,East,United States,New Jersey,Atlantic City,08401
+237,East,United States,New Jersey,Bayonne,07002
+238,East,United States,New Jersey,Belleville,07109
+239,East,United States,New Jersey,Bridgeton,08302
+240,East,United States,New Jersey,Clifton,07011
+241,East,United States,New Jersey,East Orange,07017
+242,East,United States,New Jersey,Hackensack,07601
+243,East,United States,New Jersey,Lakewood,08701
+244,East,United States,New Jersey,Linden,07036
+245,East,United States,New Jersey,Morristown,07960
+246,East,United States,New Jersey,New Brunswick,08901
+247,East,United States,New Jersey,Orange,07050
+248,East,United States,New Jersey,Passaic,07055
+249,East,United States,New Jersey,Paterson,07501
+250,East,United States,New Jersey,Perth Amboy,08861
+251,East,United States,New Jersey,Plainfield,07060
+252,East,United States,New Jersey,Vineland,08360
+253,East,United States,New Jersey,Westfield,07090
+254,East,United States,New York,Auburn,13021
+255,East,United States,New York,Buffalo,14215
+256,East,United States,New York,Freeport,11520
+257,East,United States,New York,Hempstead,11550
+258,East,United States,New York,Jamestown,14701
+259,East,United States,New York,Lindenhurst,11757
+260,East,United States,New York,Long Beach,11561
+261,East,United States,New York,Mount Vernon,10550
+262,East,United States,New York,New Rochelle,10801
+263,East,United States,New York,New York City,10009
+264,East,United States,New York,New York City,10011
+265,East,United States,New York,New York City,10024
+266,East,United States,New York,New York City,10035
+267,East,United States,New York,Niagara Falls,14304
+268,East,United States,New York,Oceanside,11572
+269,East,United States,New York,Rochester,14609
+270,East,United States,New York,Rome,13440
+271,East,United States,New York,Troy,12180
+272,East,United States,New York,Utica,13501
+273,East,United States,New York,Watertown,13601
+274,East,United States,New York,Yonkers,10701
+275,East,United States,Ohio,Akron,44312
+276,East,United States,Ohio,Bowling Green,43402
+277,East,United States,Ohio,Cincinnati,45231
+278,East,United States,Ohio,Cleveland,44105
+279,East,United States,Ohio,Columbus,43229
+280,East,United States,Ohio,Cuyahoga Falls,44221
+281,East,United States,Ohio,Dublin,43017
+282,East,United States,Ohio,Elyria,44035
+283,East,United States,Ohio,Fairfield,45014
+284,East,United States,Ohio,Grove City,43123
+285,East,United States,Ohio,Hamilton,45011
+286,East,United States,Ohio,Kent,44240
+287,East,United States,Ohio,Lakewood,44107
+288,East,United States,Ohio,Lancaster,43130
+289,East,United States,Ohio,Lorain,44052
+290,East,United States,Ohio,Marion,43302
+291,East,United States,Ohio,Mason,45040
+292,East,United States,Ohio,Medina,44256
+293,East,United States,Ohio,Mentor,44060
+294,East,United States,Ohio,Newark,43055
+295,East,United States,Ohio,Parma,44134
+296,East,United States,Ohio,Springfield,45503
+297,East,United States,Ohio,Toledo,43615
+298,East,United States,Ohio,Troy,45373
+299,East,United States,Pennsylvania,Allentown,18103
+300,East,United States,Pennsylvania,Altoona,16602
+301,East,United States,Pennsylvania,Bethlehem,18018
+302,East,United States,Pennsylvania,Chester,19013
+303,East,United States,Pennsylvania,Lancaster,17602
+304,East,United States,Pennsylvania,Philadelphia,19120
+305,East,United States,Pennsylvania,Philadelphia,19134
+306,East,United States,Pennsylvania,Philadelphia,19140
+307,East,United States,Pennsylvania,Philadelphia,19143
+308,East,United States,Pennsylvania,Reading,19601
+309,East,United States,Pennsylvania,York,17403
+310,East,United States,Rhode Island,Cranston,02920
+311,East,United States,Rhode Island,Providence,02908
+312,East,United States,Rhode Island,Warwick,02886
+313,East,United States,Rhode Island,Woonsocket,02895
+314,East,United States,Vermont,Burlington,05408
+315,East,United States,West Virginia,Wheeling,26003
+316,South,United States,Alabama,Auburn,36830
+317,South,United States,Alabama,Decatur,35601
+318,South,United States,Alabama,Florence,35630
+319,South,United States,Alabama,Hoover,35244
+320,South,United States,Alabama,Huntsville,35810
+321,South,United States,Alabama,Mobile,36608
+322,South,United States,Alabama,Montgomery,36116
+323,South,United States,Alabama,Tuscaloosa,35401
+324,South,United States,Arkansas,Conway,72032
+325,South,United States,Arkansas,Fayetteville,72701
+326,South,United States,Arkansas,Hot Springs,71901
+327,South,United States,Arkansas,Jonesboro,72401
+328,South,United States,Arkansas,Little Rock,72209
+329,South,United States,Arkansas,Pine Bluff,71603
+330,South,United States,Arkansas,Rogers,72756
+331,South,United States,Arkansas,Springdale,72762
+332,South,United States,Arkansas,Texarkana,71854
+333,South,United States,Florida,Apopka,32712
+334,South,United States,Florida,Boca Raton,33433
+335,South,United States,Florida,Boynton Beach,33437
+336,South,United States,Florida,Coral Gables,33134
+337,South,United States,Florida,Coral Springs,33065
+338,South,United States,Florida,Daytona Beach,32114
+339,South,United States,Florida,Delray Beach,33445
+340,South,United States,Florida,Deltona,32725
+341,South,United States,Florida,Fort Lauderdale,33311
+342,South,United States,Florida,Hialeah,33012
+343,South,United States,Florida,Hollywood,33021
+344,South,United States,Florida,Homestead,33030
+345,South,United States,Florida,Jacksonville,32216
+346,South,United States,Florida,Jupiter,33458
+347,South,United States,Florida,Kissimmee,34741
+348,South,United States,Florida,Lakeland,33801
+349,South,United States,Florida,Margate,33063
+350,South,United States,Florida,Melbourne,32935
+351,South,United States,Florida,Miami,33142
+352,South,United States,Florida,Miami,33178
+353,South,United States,Florida,Miami,33180
+354,South,United States,Florida,Miramar,33023
+355,South,United States,Florida,North Miami,33161
+356,South,United States,Florida,Orlando,32839
+357,South,United States,Florida,Ormond Beach,32174
+358,South,United States,Florida,Palm Coast,32137
+359,South,United States,Florida,Pembroke Pines,33024
+360,South,United States,Florida,Pensacola,32503
+361,South,United States,Florida,Plantation,33317
+362,South,United States,Florida,Pompano Beach,33068
+363,South,United States,Florida,Port Orange,32127
+364,South,United States,Florida,Port Saint Lucie,34952
+365,South,United States,Florida,Saint Petersburg,33710
+366,South,United States,Florida,Sanford,32771
+367,South,United States,Florida,Tallahassee,32303
+368,South,United States,Florida,Tamarac,33319
+369,South,United States,Florida,Tampa,33614
+370,South,United States,Florida,West Palm Beach,33407
+371,South,United States,Georgia,Athens,30605
+372,South,United States,Georgia,Atlanta,30318
+373,South,United States,Georgia,Columbus,31907
+374,South,United States,Georgia,East Point,30344
+375,South,United States,Georgia,Macon,31204
+376,South,United States,Georgia,Marietta,30062
+377,South,United States,Georgia,Roswell,30076
+378,South,United States,Georgia,Sandy Springs,30328
+379,South,United States,Georgia,Smyrna,30080
+380,South,United States,Georgia,Warner Robins,31088
+381,South,United States,Georgia,Woodstock,30188
+382,South,United States,Kentucky,Bowling Green,42104
+383,South,United States,Kentucky,Florence,41042
+384,South,United States,Kentucky,Georgetown,40324
+385,South,United States,Kentucky,Henderson,42420
+386,South,United States,Kentucky,Louisville,40214
+387,South,United States,Kentucky,Murray,42071
+388,South,United States,Kentucky,Owensboro,42301
+389,South,United States,Kentucky,Richmond,40475
+390,South,United States,Louisiana,Bossier City,71111
+391,South,United States,Louisiana,Kenner,70065
+392,South,United States,Louisiana,Lafayette,70506
+393,South,United States,Louisiana,Lake Charles,70601
+394,South,United States,Louisiana,Monroe,71203
+395,South,United States,Mississippi,Gulfport,39503
+396,South,United States,Mississippi,Hattiesburg,39401
+397,South,United States,Mississippi,Jackson,39212
+398,South,United States,Mississippi,Southaven,38671
+399,South,United States,North Carolina,Asheville,28806
+400,South,United States,North Carolina,Burlington,27217
+401,South,United States,North Carolina,Cary,27511
+402,South,United States,North Carolina,Chapel Hill,27514
+403,South,United States,North Carolina,Charlotte,28205
+404,South,United States,North Carolina,Concord,28027
+405,South,United States,North Carolina,Durham,27707
+406,South,United States,North Carolina,Fayetteville,28314
+407,South,United States,North Carolina,Gastonia,28052
+408,South,United States,North Carolina,Goldsboro,27534
+409,South,United States,North Carolina,Greensboro,27405
+410,South,United States,North Carolina,Greenville,27834
+411,South,United States,North Carolina,Hickory,28601
+412,South,United States,North Carolina,Jacksonville,28540
+413,South,United States,North Carolina,Monroe,28110
+414,South,United States,North Carolina,Raleigh,27604
+415,South,United States,North Carolina,Thomasville,27360
+416,South,United States,North Carolina,Wilmington,28403
+417,South,United States,North Carolina,Wilson,27893
+418,South,United States,South Carolina,Columbia,29203
+419,South,United States,South Carolina,Florence,29501
+420,South,United States,South Carolina,Mount Pleasant,29464
+421,South,United States,South Carolina,North Charleston,29406
+422,South,United States,South Carolina,Rock Hill,29730
+423,South,United States,South Carolina,Summerville,29483
+424,South,United States,Tennessee,Bartlett,38134
+425,South,United States,Tennessee,Bristol,37620
+426,South,United States,Tennessee,Chattanooga,37421
+427,South,United States,Tennessee,Clarksville,37042
+428,South,United States,Tennessee,Columbia,38401
+429,South,United States,Tennessee,Franklin,37064
+430,South,United States,Tennessee,Hendersonville,37075
+431,South,United States,Tennessee,Jackson,38301
+432,South,United States,Tennessee,Johnson City,37604
+433,South,United States,Tennessee,Knoxville,37918
+434,South,United States,Tennessee,Lebanon,37087
+435,South,United States,Tennessee,Memphis,38109
+436,South,United States,Tennessee,Murfreesboro,37130
+437,South,United States,Tennessee,Nashville,37211
+438,South,United States,Tennessee,Smyrna,37167
+439,South,United States,Virginia,Alexandria,22304
+440,South,United States,Virginia,Arlington,22204
+441,South,United States,Virginia,Charlottesville,22901
+442,South,United States,Virginia,Chesapeake,23320
+443,South,United States,Virginia,Hampton,23666
+444,South,United States,Virginia,Harrisonburg,22801
+445,South,United States,Virginia,Newport News,23602
+446,South,United States,Virginia,Richmond,23223
+447,South,United States,Virginia,Salem,24153
+448,South,United States,Virginia,Springfield,22153
+449,South,United States,Virginia,Suffolk,23434
+450,South,United States,Virginia,Virginia Beach,23464
+451,South,United States,Virginia,Waynesboro,22980
+452,West,United States,Arizona,Avondale,85323
+453,West,United States,Arizona,Bullhead City,86442
+454,West,United States,Arizona,Chandler,85224
+455,West,United States,Arizona,Gilbert,85234
+456,West,United States,Arizona,Glendale,85301
+457,West,United States,Arizona,Mesa,85204
+458,West,United States,Arizona,Peoria,85345
+459,West,United States,Arizona,Phoenix,85023
+460,West,United States,Arizona,Scottsdale,85254
+461,West,United States,Arizona,Sierra Vista,85635
+462,West,United States,Arizona,Tempe,85281
+463,West,United States,Arizona,Tucson,85705
+464,West,United States,Arizona,Yuma,85364
+465,West,United States,California,Anaheim,92804
+466,West,United States,California,Antioch,94509
+467,West,United States,California,Apple Valley,92307
+468,West,United States,California,Bakersfield,93309
+469,West,United States,California,Brentwood,94513
+470,West,United States,California,Burbank,91505
+471,West,United States,California,Camarillo,93010
+472,West,United States,California,Chico,95928
+473,West,United States,California,Chula Vista,91911
+474,West,United States,California,Citrus Heights,95610
+475,West,United States,California,Coachella,92236
+476,West,United States,California,Concord,94521
+477,West,United States,California,Costa Mesa,92627
+478,West,United States,California,Danville,94526
+479,West,United States,California,Davis,95616
+480,West,United States,California,Dublin,94568
+481,West,United States,California,El Cajon,92020
+482,West,United States,California,Encinitas,92024
+483,West,United States,California,Escondido,92025
+484,West,United States,California,Fairfield,94533
+485,West,United States,California,Fresno,93727
+486,West,United States,California,Hesperia,92345
+487,West,United States,California,Huntington Beach,92646
+488,West,United States,California,Inglewood,90301
+489,West,United States,California,La Mesa,91941
+490,West,United States,California,La Quinta,92253
+491,West,United States,California,Laguna Niguel,92677
+492,West,United States,California,Lake Elsinore,92530
+493,West,United States,California,Lake Forest,92630
+494,West,United States,California,Lakewood,90712
+495,West,United States,California,Lancaster,93534
+496,West,United States,California,Lodi,95240
+497,West,United States,California,Long Beach,90805
+498,West,United States,California,Los Angeles,90004
+499,West,United States,California,Los Angeles,90008
+500,West,United States,California,Los Angeles,90032
+501,West,United States,California,Los Angeles,90036
+502,West,United States,California,Los Angeles,90045
+503,West,United States,California,Los Angeles,90049
+504,West,United States,California,Manteca,95336
+505,West,United States,California,Mission Viejo,92691
+506,West,United States,California,Modesto,95351
+507,West,United States,California,Montebello,90640
+508,West,United States,California,Moreno Valley,92553
+509,West,United States,California,Morgan Hill,95037
+510,West,United States,California,Murrieta,92563
+511,West,United States,California,Oakland,94601
+512,West,United States,California,Oceanside,92054
+513,West,United States,California,Ontario,91761
+514,West,United States,California,Oxnard,93030
+515,West,United States,California,Pasadena,91104
+516,West,United States,California,Pico Rivera,90660
+517,West,United States,California,Pomona,91767
+518,West,United States,California,Rancho Cucamonga,91730
+519,West,United States,California,Redding,96003
+520,West,United States,California,Redlands,92374
+521,West,United States,California,Redondo Beach,90278
+522,West,United States,California,Redwood City,94061
+523,West,United States,California,Riverside,92503
+524,West,United States,California,Roseville,95661
+525,West,United States,California,Sacramento,95823
+526,West,United States,California,Salinas,93905
+527,West,United States,California,San Bernardino,92404
+528,West,United States,California,San Clemente,92672
+529,West,United States,California,San Diego,92024
+530,West,United States,California,San Diego,92037
+531,West,United States,California,San Diego,92105
+532,West,United States,California,San Francisco,94109
+533,West,United States,California,San Francisco,94110
+534,West,United States,California,San Francisco,94122
+535,West,United States,California,San Gabriel,91776
+536,West,United States,California,San Jose,95123
+537,West,United States,California,San Luis Obispo,93405
+538,West,United States,California,San Mateo,94403
+539,West,United States,California,Santa Ana,92704
+540,West,United States,California,Santa Barbara,93101
+541,West,United States,California,Santa Clara,95051
+542,West,United States,California,Santa Maria,93454
+543,West,United States,California,Stockton,95207
+544,West,United States,California,Sunnyvale,94086
+545,West,United States,California,Temecula,92592
+546,West,United States,California,Thousand Oaks,91360
+547,West,United States,California,Torrance,90503
+548,West,United States,California,Vacaville,95687
+549,West,United States,California,Vallejo,94591
+550,West,United States,California,Visalia,93277
+551,West,United States,California,Westminster,92683
+552,West,United States,California,Whittier,90604
+553,West,United States,California,Woodland,95695
+554,West,United States,California,Yucaipa,92399
+555,West,United States,Colorado,Arvada,80004
+556,West,United States,Colorado,Aurora,80013
+557,West,United States,Colorado,Broomfield,80020
+558,West,United States,Colorado,Colorado Springs,80906
+559,West,United States,Colorado,Commerce City,80022
+560,West,United States,Colorado,Denver,80219
+561,West,United States,Colorado,Englewood,80112
+562,West,United States,Colorado,Fort Collins,80525
+563,West,United States,Colorado,Greeley,80634
+564,West,United States,Colorado,Littleton,80122
+565,West,United States,Colorado,Longmont,80501
+566,West,United States,Colorado,Louisville,80027
+567,West,United States,Colorado,Loveland,80538
+568,West,United States,Colorado,Parker,80134
+569,West,United States,Colorado,Pueblo,81001
+570,West,United States,Colorado,Thornton,80229
+571,West,United States,Idaho,Boise,83704
+572,West,United States,Idaho,Caldwell,83605
+573,West,United States,Idaho,Lewiston,83501
+574,West,United States,Idaho,Meridian,83642
+575,West,United States,Idaho,Pocatello,83201
+576,West,United States,Idaho,Twin Falls,83301
+577,West,United States,Montana,Billings,59102
+578,West,United States,Montana,Bozeman,59715
+579,West,United States,Montana,Great Falls,59405
+580,West,United States,Montana,Helena,59601
+581,West,United States,Montana,Missoula,59801
+582,West,United States,Nevada,Henderson,89015
+583,West,United States,Nevada,Las Vegas,89115
+584,West,United States,Nevada,North Las Vegas,89031
+585,West,United States,Nevada,Reno,89502
+586,West,United States,Nevada,Sparks,89431
+587,West,United States,New Mexico,Albuquerque,87105
+588,West,United States,New Mexico,Carlsbad,88220
+589,West,United States,New Mexico,Clovis,88101
+590,West,United States,New Mexico,Farmington,87401
+591,West,United States,New Mexico,Las Cruces,88001
+592,West,United States,New Mexico,Rio Rancho,87124
+593,West,United States,New Mexico,Santa Fe,87505
+594,West,United States,Oregon,Eugene,97405
+595,West,United States,Oregon,Gresham,97030
+596,West,United States,Oregon,Hillsboro,97123
+597,West,United States,Oregon,Medford,97504
+598,West,United States,Oregon,Portland,97206
+599,West,United States,Oregon,Redmond,97756
+600,West,United States,Oregon,Salem,97301
+601,West,United States,Oregon,Springfield,97477
+602,West,United States,Oregon,Tigard,97224
+603,West,United States,Utah,Draper,84020
+604,West,United States,Utah,Layton,84041
+605,West,United States,Utah,Lehi,84043
+606,West,United States,Utah,Logan,84321
+607,West,United States,Utah,Murray,84107
+608,West,United States,Utah,Orem,84057
+609,West,United States,Utah,Pleasant Grove,84062
+610,West,United States,Utah,Provo,84604
+611,West,United States,Utah,Salt Lake City,84106
+612,West,United States,Utah,West Jordan,84084
+613,West,United States,Washington,Auburn,98002
+614,West,United States,Washington,Bellevue,98006
+615,West,United States,Washington,Bellingham,98226
+616,West,United States,Washington,Covington,98042
+617,West,United States,Washington,Des Moines,98198
+618,West,United States,Washington,Edmonds,98026
+619,West,United States,Washington,Everett,98208
+620,West,United States,Washington,Kent,98031
+621,West,United States,Washington,Longview,98632
+622,West,United States,Washington,Marysville,98270
+623,West,United States,Washington,Olympia,98502
+624,West,United States,Washington,Pasco,99301
+625,West,United States,Washington,Redmond,98052
+626,West,United States,Washington,Renton,98059
+627,West,United States,Washington,Seattle,98103
+628,West,United States,Washington,Seattle,98105
+629,West,United States,Washington,Seattle,98115
+630,West,United States,Washington,Spokane,99207
+631,West,United States,Washington,Vancouver,98661
+632,West,United States,Wyoming,Cheyenne,82001

@@ -1,0 +1,54 @@
+{
+  "original_row_count": 9994,
+  "cleaned_row_count": 9993,
+  "exact_duplicates_detected": 0,
+  "content_duplicates_detected": 1,
+  "duplicate_row_ids_removed": [
+    3407
+  ],
+  "null_values_detected": {
+    "row_id": 0,
+    "order_id": 0,
+    "order_date": 0,
+    "ship_date": 0,
+    "ship_mode": 0,
+    "customer_id": 0,
+    "customer_name": 0,
+    "segment": 0,
+    "country": 0,
+    "city": 0,
+    "state": 0,
+    "postal_code": 0,
+    "region": 0,
+    "product_id": 0,
+    "category": 0,
+    "sub_category": 0,
+    "product_name": 0,
+    "sales": 0,
+    "quantity": 0,
+    "discount": 0,
+    "profit": 0
+  },
+  "rows_dropped_missing_critical": 0,
+  "negative_sales_records": 0,
+  "zero_sales_records": 0,
+  "negative_profit_records": 1870,
+  "invalid_order_dates": 0,
+  "invalid_ship_dates": 0,
+  "ship_before_order_count": 0,
+  "postal_codes_zero_padded": 449,
+  "records_removed_total": 1,
+  "records_modified_notes": [
+    "Zero-padded 449 postal_code values to 5-character strings (e.g., '1040' -> '01040')."
+  ],
+  "cleaning_decisions": [
+    "Standardized all 21 column names to lowercase snake_case (e.g., 'Order Date' -> 'order_date', 'Sub-Category' -> 'sub_category').",
+    "Trimmed leading/trailing whitespace across 15 text columns and normalized empty strings to missing (NA).",
+    "Parsed order_date and ship_date to datetime64[ns] (invalid order_date=0, invalid ship_date=0, ship_date < order_date=0).",
+    "Converted postal_code from integer to 5-character zero-padded string to preserve US Northeast leading zeros.",
+    "Verified 0 missing values in critical fields (order_id, order_date, product_id, region, sales, quantity); no imputation needed.",
+    "Removed confirmed duplicate line item(s) identical across all 20 business columns (excluding row_id): removed row_id=[3407].",
+    "Investigated negative values: negative sales=0, zero sales=0, negative profit=1870. Preserved all records and added audit flags (is_return_or_refund, is_loss_order) so valid returns or discounted loss orders are never silently deleted.",
+    "Engineered time, order, and financial features from existing columns: order_year, order_quarter_num, order_quarter, order_month, order_month_name, order_month_abbr, order_year_month, shipping_days, profit_margin_pct, unit_price_after_discount, order_total_sales, and order_item_count."
+  ]
+}
